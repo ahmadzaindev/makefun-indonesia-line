@@ -10,6 +10,7 @@ has actually been there instead of a travel-advert phrase.
 import os
 
 CANDIDATES = [
+    "Indonesia is 17,000 islands where breakfast is rice, the rain keeps a schedule, and every stranger feeds you first.",
     "In Indonesia you eat breakfast above the clouds on a volcano, "
     "swim before lunch in water so clear your shadow looks painted "
     "on, and end the day where the jungle hums louder than the city "
@@ -42,7 +43,8 @@ SENSES = ("rendang", "satay", "gamelan", "volcano", "rice terraces",
           "komodo", "raja ampat", "bakso", "waterfall", "night market",
           "offerings", "coffee", "jungle", "footprints")
 # The pull to book now: second person, present tense, close and possible.
-PULL = ("you ", "come ", "stand ", "booked", "yours", "your ")
+PULL = ("you ", "come ", "stand ", "booked", "yours", "your ",
+        "window seat")
 # Phrases every travel advert already uses: no freshness points.
 CLICHES = ("paradise", "hidden gem", "breathtaking", "tropical",
            "magical", "unforgettable", "stunning", "beautiful beaches")
